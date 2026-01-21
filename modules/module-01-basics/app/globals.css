@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Global styles live here. Tailwind's preflight will normalize HTML defaults
+  so you can focus on utility classes instead of manual resets.
+*/
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900;
+}
